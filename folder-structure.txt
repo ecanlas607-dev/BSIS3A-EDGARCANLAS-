@@ -1,0 +1,25 @@
+mvc
+├── config/
+│   ├── database.example.php
+│   └── database.php
+├── controllers/
+│   ├── AboutController.php
+│   └── HomeController.php
+├── models/
+│   └── PageModel.php
+├── public/
+│   ├── .htaccess
+│   └── index.php
+├── views/
+│   ├── partials/
+│   │   ├── footer.php
+│   │   └── navbar.php
+│   ├── about.php
+│   ├── home.php
+│   └── layout.php
+├── .htaccess
+├── folder-structure.txt
+└── README.md
+
+#Run on Localhost (on Terminal type)
+php -S localhost:8000 -t public

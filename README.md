@@ -1,0 +1,25 @@
+## PHP and HTMX with MVC Approach
+
+This project mvc is a PHP project that uses the HTMX library to build web applications with a MVC like approach.
+
+# Installation
+
+To install the mvc project, you can run the following command:
+
+1. Clone the repository:
+   ```sh
+   git clone https://github.com/m1ch93l/mvc.git
+   ```
+2. Navigate to the project directory:
+   ```sh
+   cd mvc
+   ```
+3. Start a local server:
+
+- You can use xampp or any other local server setup.
+- Place the project files in the server's root directory (e.g., `htdocs` for XAMPP, `www` for Laragon and ServBay).
+- Access the application via your web browser at `http://localhost/mvc`.
+
+## License
+
+The mvc software is licensed under the [MIT license](https://opensource.org/licenses/MIT).
